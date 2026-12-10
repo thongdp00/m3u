@@ -765,6 +765,7 @@ https://vmttv.dpdns.org/tv360/?id=360-tham-tu-conan
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 https://vmttv.dpdns.org/tv360/?id=phim-au-my
 #EXTINF:-1 tvg-id="360bolero"  tvg-logo="https://img-evg1.tv360.vn/image1/2026/10/13/09/1791858575882/443f73b6662b_640_360.png" group-title="🔹Phim truyện🔹", 360 Bolero
+https://vmttv.dpdns.org/tv360/?id=360-karaoke-bolero
 
 #EXTINF:-1 tvg-id="phim-bo-tu-bao-thu" tvg-logo="https://images.fptplay53.net/media/OTT/VOD/2025/08/28/bo-tu-bao-thu-fpt-play-1756374565016_Landscape.jpg" group-title="🔹Phim truyện🔹",Bộ Tứ Báo Thủ
 https://s6.kkphimplayer6.com/20250901/2RZvePPZ/3500kb/hls/index.m3u8
