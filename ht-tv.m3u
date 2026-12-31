@@ -547,7 +547,8 @@ http://113.178.28.235:8889/ace/tv360mpd.php?id=92
 #EXTVLCOPT:http-user-agent=dovietsy
 http://113.178.28.235:8889/ace/tv360mpd.php?id=32
 #EXTINF:-1 tvg-id="youtv" group-title="Địa Phương" tvg-logo="https://img-ali1.tv360.vn/image1/2020_09_23/1600823396313/7b474bf7bbce_640_360.png", YouTV
-https://vmttv.dpdns.org/tv360/?id=youtv
+#EXTVLCOPT:http-user-agent=dovietsy
+http://113.178.28.235:8889/ace/tv360mpd.php?id=31
 
 #EXTINF:-1  tvg-id="spotv" tvg-logo="https://raw.githubusercontent.com/hieu-TQS/LOGO-IPTV/main/spotv.png" group-title="Quốc Tế",SPOTV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
